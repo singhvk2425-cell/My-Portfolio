@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vishal Kumar Singh | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root { --primary: #2563eb; --dark: #1e293b; --light: #f8fafc; --gray: #64748b; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; background: var(--light); color: var(--dark); line-height: 1.6; scroll-behavior: smooth; }
+        header { background: var(--dark); color: white; padding: 5rem 2rem; text-align: center; }
+        .container { max-width: 1000px; margin: auto; padding: 2rem; }
+        .nav { position: sticky; top: 0; background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 1rem; display: flex; justify-content: center; gap: 20px; z-index: 1000; }
+        .nav a { text-decoration: none; color: var(--dark); font-weight: bold; }
+        .social-links { margin-top: 1.5rem; display: flex; justify-content: center; gap: 20px; }
+        .social-links a { color: white; text-decoration: none; font-size: 1.8rem; transition: 0.3s; }
+        .social-links a:hover { color: var(--primary); transform: scale(1.1); }
+        .section { margin-bottom: 3rem; background: white; padding: 2.5rem; border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+        h2 { border-bottom: 3px solid var(--primary); display: inline-block; margin-bottom: 1.5rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+        .card { border: 1px solid #e2e8f0; padding: 1.5rem; border-radius: 10px; transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); border-color: var(--primary); }
+        .skills-tag { display: inline-block; background: #dbeafe; color: var(--primary); padding: 6px 14px; border-radius: 20px; margin: 5px; font-size: 0.85rem; font-weight: 600; }
+        footer { text-align: center; padding: 3rem; color: var(--gray); font-size: 0.9rem; border-top: 1px solid #e2e8f0; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Vishal Kumar Singh</h1>
+    <p style="font-size: 1.2rem; opacity: 0.9;">MCA Graduate & IT Professional</p>
+    <div style="margin-top: 10px; color: #cbd5e1;">
+        <i class="fas fa-envelope"></i> singhvk2425@gmail.com | <i class="fas fa-phone"></i> +91 9110116102
+    </div>
+    
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/vishal-kumar-singh-1b1b1b1b" target="_blank"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/vishalkumar" target="_blank"><i class="fab fa-github"></i></a>
+    </div>
+</header>
+
+<div class="nav">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+</div>
+
+<div class="container">
+    <section id="about" class="section">
+        <h2>Professional Summary</h2>
+        <p>MCA candidate with a B.Sc. in IT and 2 years of experience as a Laboratory Technician[cite: 8, 9]. Committed to delivering user-focused solutions with expertise in Python, Java, and SQL[cite: 6, 8, 34].</p>
+    </section>
+
+    <section id="skills" class="section">
+        <h2>Technical Skills</h2>
+        <span class="skills-tag">Python</span> <span class="skills-tag">Java</span> <span class="skills-tag">SQL</span> <span class="skills-tag">HTML5/CSS3</span> <span class="skills-tag">JavaScript</span> <span class="skills-tag">Git</span> <span class="skills-tag">MS Excel</span> [cite: 34]
+    </section>
+
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="grid">
+            <div class="card">
+                <h3>Student Management System</h3>
+                <p>Built a desktop app using Python and SQLite for CRUD operations[cite: 18, 23, 25].</p>
+            </div>
+            <div class="card">
+                <h3>Hospital Inventory Tracker</h3>
+                <p>Designed an Excel-based system to monitor consumables with VBA and Pivot Tables[cite: 26, 27, 29].</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section">
+        <h2>Education</h2>
+        <p><strong>Master of Computer Applications (MCA)</strong> - Lovely Professional University (67.40%) [cite: 13, 19]</p>
+        <p><strong>B.Sc. in IT</strong> - T.M. University (76.25%) [cite: 14, 20]</p>
+        <p><strong>Diploma in Pharmacy</strong> [cite: 37]</p>
+    </section>
+</div>
+
+<footer>
+    <p>&copy; 2026 Vishal Kumar Singh</p>
+</footer>
+
+</body>
+</html>
